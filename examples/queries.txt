@@ -1,0 +1,8 @@
+# 男性记录的年龄均值查询，截断区间 [17, 90]
+type=mean epsilon=0.35 column=age where=sex:Male clip=17:90
+
+# 女性职业的差分隐私类别选择
+type=mode epsilon=0.30 column=occupation where=sex:Female candidates=Exec-managerial|Prof-specialty|Other-service|Sales
+
+# 女性记录的年龄均值查询
+type=mean epsilon=0.25 column=age where=sex:Female clip=17:90

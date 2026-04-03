@@ -1,0 +1,4 @@
+# 请求的 epsilon 总和为 1.20，若 epsilon-total=1.0 预期会超预算
+type=mean epsilon=0.40 column=age where=sex:Male clip=17:90
+type=mode epsilon=0.40 column=occupation where=sex:Female candidates=Exec-managerial|Prof-specialty|Other-service|Sales
+type=mean epsilon=0.40 column=age where=sex:Female clip=17:90
